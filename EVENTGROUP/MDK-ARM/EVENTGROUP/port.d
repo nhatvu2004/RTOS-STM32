@@ -1,0 +1,12 @@
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/port.c
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+eventgroup\port.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+eventgroup\port.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+eventgroup\port.o: ../Core/Inc/FreeRTOSConfig.h
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+eventgroup\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

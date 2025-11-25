@@ -1,0 +1,15 @@
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+eventgroup\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+eventgroup\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+eventgroup\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+eventgroup\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+eventgroup\queue.o: ../Core/Inc/FreeRTOSConfig.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+eventgroup\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
